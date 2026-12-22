@@ -1,0 +1,6 @@
+{
+  "name": "HELIOS BREACH",
+  "description": "3D Isometric Sci-Fi Action-RPG Shooter built on Three.js WebGL2 with procedural PBR materials, custom GLSL shaders, and Rain Deck 01 combat sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
